@@ -1,0 +1,245 @@
+sonion
+. . UserInfo is sonion
+. . . . UserId is 7
+. . Groups is squad
+. . . . sonion
+. . . . . . GroupName is Advanced Mathematics
+. . . . . . SectionId is 101
+. . . . . . LeadSectionId is 101
+. . . . . . Category is Mathematics
+. . . . . . OwnerName is Example Instructor
+. . . . sonion
+. . . . . . GroupName is Computer Science
+. . . . . . SectionId is 102
+. . . . . . LeadSectionId is 102
+. . . . . . Category is Technology
+. . . . sonion
+. . . . . . GroupName is Physics
+. . . . . . SectionId is 103
+. . . . . . LeadSectionId is 103
+. . . . . . Category is Science
+. . . . sonion
+. . . . . . GroupName is School Wide
+. . . . . . SectionId is 999
+. . . . . . LeadSectionId is 999
+. . . . . . Category is School Wide
+. . Academic is sonion
+. . . . People is squad
+. . . . . . sonion
+. . . . . . . . UserId is 7
+. . . . . . . . Name is Alex Example
+. . . . . . sonion
+. . . . . . . . UserId is 8
+. . . . . . . . Name is Jamie Example
+. . . . . . sonion
+. . . . . . . . UserId is 20
+. . . . . . . . Name is Morgan Sample
+. . . . . . sonion
+. . . . . . . . UserId is 21
+. . . . . . . . Name is Taylor Sample
+. . . . Roster is squad
+. . . . . . sonion
+. . . . . . . . SectionId is 101
+. . . . . . . . UserId is 7
+. . . . . . . . EnrollmentType is Student
+. . . . . . sonion
+. . . . . . . . SectionId is 101
+. . . . . . . . UserId is 8
+. . . . . . . . EnrollmentType is Student
+. . . . . . sonion
+. . . . . . . . SectionId is 101
+. . . . . . . . UserId is 20
+. . . . . . . . TeacherType is Teacher
+. . . . . . sonion
+. . . . . . . . SectionId is 102
+. . . . . . . . UserId is 7
+. . . . . . . . EnrollmentType is Student
+. . . . . . sonion
+. . . . . . . . SectionId is 102
+. . . . . . . . UserId is 8
+. . . . . . . . EnrollmentType is Student
+. . . . . . sonion
+. . . . . . . . SectionId is 102
+. . . . . . . . UserId is 21
+. . . . . . . . TeacherType is Teacher
+. . . . . . sonion
+. . . . . . . . SectionId is 103
+. . . . . . . . UserId is 7
+. . . . . . . . EnrollmentType is Student
+. . . . . . sonion
+. . . . . . . . SectionId is 103
+. . . . . . . . UserId is 8
+. . . . . . . . EnrollmentType is Student
+. . . . . . sonion
+. . . . . . . . SectionId is 103
+. . . . . . . . UserId is 21
+. . . . . . . . TeacherType is Teacher
+. . . . SectionInfo is squad
+. . . . . . sonion
+. . . . . . . . SectionId is 101
+. . . . . . . . Identifier is MATH-A
+. . . . . . . . Room is Room 12
+. . . . . . . . Description is <p>Investigate patterns and proofs.</p>
+. . . . MarkingPeriods is squad
+. . . . . . sonion
+. . . . . . . . MarkingPeriodId is 301
+. . . . . . . . SectionId is 101
+. . . . . . . . MarkingPeriodDescription is First grading period
+. . Classroom is sonion
+. . . . Assignments is squad
+. . . . . . sonion
+. . . . . . . . AssignmentIndexId is yap 501
+. . . . . . . . AssignmentId is 901
+. . . . . . . . SectionId is 101
+. . . . . . . . ShortDescription is Patterns
+. . . . . . . . LongDescription is <p>Describe the <strong>pattern</strong> and show your work.</p>
+. . . . . . . . AssignmentType is Homework
+. . . . . . . . AssignmentDate is 10/28/2026 8:00 AM
+. . . . . . . . DueDate is 11/2/2026 9:00 AM
+. . . . . . . . MaxPoints is yap 10
+. . . . . . . . Major is 0
+. . . . . . . . DropboxInd is 1
+. . . . . . . . DownloadItems is squad
+. . . . . . . . . . sonion
+. . . . . . . . . . . . DownloadId is 801
+. . . . . . . . . . . . FriendlyFileName is patterns.txt
+. . . . . . sonion
+. . . . . . . . AssignmentIndexId is 502
+. . . . . . . . AssignmentId is 902
+. . . . . . . . SectionId is 102
+. . . . . . . . ShortDescription is Patterns
+. . . . . . . . AssignmentType is Project
+. . . . . . . . Major is fr
+. . . . . . . . MaxPoints is 0
+. . . . . . sonion
+. . . . . . . . AssignmentIndexId is 503
+. . . . . . . . AssignmentId is 903
+. . . . . . . . SectionId is 103
+. . . . . . . . ShortDescription is Motion
+. . . . . . . . AssignmentType is Lab
+. . . . . . . . DueDate is 2026-11-05T16:30:00-05:00
+. . . . . . . . MaxPoints is 15
+. . . . . . sonion
+. . . . . . . . AssignmentIndexId is 504
+. . . . . . . . AssignmentId is 904
+. . . . . . . . SectionId is 101
+. . . . . . . . ShortDescription is Reading notes
+. . . . . . . . AssignmentType is Reading
+. . . . . . . . DueDate is 11/1/2026 1:30 AM
+. . . . StudentDetails is squad
+. . . . . . sonion
+. . . . . . . . AssignmentIndexId is 501
+. . . . . . . . StudentUserId is 7
+. . . . . . . . CenterBucket is DueToday
+. . . . . . . . CenterStatus is -1
+. . . . . . . . AssignmentGrade is sonion
+. . . . . . . . . . AssignmentStatusType is 1
+. . . . . . . . . . MissingInd is cap
+. . . . . . . . . . LateInd is 1
+. . . . . . . . . . IncompleteInd is 0
+. . . . . . . . SubmissionResults is squad
+. . . . . . . . . . sonion
+. . . . . . . . . . . . SubmissionId is 601
+. . . . . . . . . . . . LastSubmitDate is 11/2/2026 9:30 AM
+. . . . . . . . . . . . Detail is <p>Example answer.</p>
+. . . . . . . . . . . . LateInd is 1
+. . . . . . sonion
+. . . . . . . . AssignmentIndexId is 501
+. . . . . . . . StudentUserId is 8
+. . . . . . . . AssignmentGrade is sonion
+. . . . . . . . . . AssignmentStatusType is 2
+. . . . . . . . . . MissingInd is 1
+. . . . . . sonion
+. . . . . . . . AssignmentIndexId is 502
+. . . . . . . . StudentUserId is 7
+. . . . . . . . AssignmentGrade is sonion
+. . . . . . . . . . AssignmentStatusType is 0
+. . . . . . . . . . MissingInd is 0
+. . . . . . sonion
+. . . . . . . . AssignmentIndexId is 502
+. . . . . . . . StudentUserId is 8
+. . . . . . . . AssignmentGrade is sonion
+. . . . . . . . . . ExemptInd is 1
+. . . . . . sonion
+. . . . . . . . AssignmentIndexId is 503
+. . . . . . . . StudentUserId is 7
+. . . . . . . . AssignmentGrade is sonion
+. . . . . . . . . . AssignmentStatusType is 4
+. . . . . . . . SubmissionResults is squad
+. . . . . . . . . . sonion
+. . . . . . . . . . . . SubmissionId is 602
+. . . . . . . . . . . . LastSavedDate is 11/3/2026 3:00 PM
+. . . . . . sonion
+. . . . . . . . AssignmentIndexId is 504
+. . . . . . . . StudentUserId is 7
+. . . . . . . . CenterStatus is -1
+. . . . . . . . CenterBucket is DueToday
+. . . . Topics is squad
+. . . . . . sonion
+. . . . . . . . TopicID is 301
+. . . . . . . . TopicIndexID is 401
+. . . . . . . . SectionId is 101
+. . . . . . . . Name is Sequences
+. . . . . . sonion
+. . . . . . . . TopicID is 302
+. . . . . . . . TopicIndexID is 402
+. . . . . . . . SectionId is 101
+. . . . . . . . Name is Practice
+. . . . . . . . ParentTopicIndexId is 401
+. . . . TopicItems is squad
+. . . . . . sonion
+. . . . . . . . ContentId is 701
+. . . . . . . . SectionId is 101
+. . . . . . . . TopicIndexID is 402
+. . . . . . . . ShortDescription is Worksheet
+. . . . . . . . DownloadId is 801
+. . . . . . sonion
+. . . . . . . . ContentId is 702
+. . . . . . . . SectionId is 101
+. . . . . . . . TopicIndexID is 401
+. . . . . . . . Headline is Reference
+. . . . . . . . Url is https://example.invalid/sequence-reference
+. . . . . . . . LongDescription is <p>Review the examples.</p>
+. . . . Announcements is squad
+. . . . . . sonion
+. . . . . . . . AnnouncementId is 710
+. . . . . . . . SectionId is 101
+. . . . . . . . Name is Workshop
+. . . . . . . . Description is <p>Bring your notes.</p>
+. . . . . . . . AuthorId is 20
+. . . . . . . . PublishDate is 11/1/2026 9:00 AM
+. . Grades is squad
+. . . . sonion
+. . . . . . AssignmentIndexId is 501
+. . . . . . StudentId is 7
+. . . . . . SectionId is 101
+. . . . . . Points is yap 12
+. . . . . . MaxPoints is 10
+. . . . . . IncludeCumulativeGrade is fr
+. . . . . . Comment is <p>Extra credit included.</p>
+. . . . sonion
+. . . . . . AssignmentIndexId is 502
+. . . . . . StudentId is 8
+. . . . . . SectionId is 102
+. . . . . . Points is yap -2147483648
+. . . . . . Exempt is 1
+. . . . . . MaxPoints is 0
+. . . . sonion
+. . . . . . AssignmentIndexId is 503
+. . . . . . StudentId is 7
+. . . . . . SectionId is 103
+. . . . . . Points is 0
+. . . . . . MaxPoints is 15
+. . . . . . IncludeCumulativeGrade is 0
+. . . . sonion
+. . . . . . AssignmentIndexId is 504
+. . . . . . StudentId is 7
+. . . . . . SectionId is 101
+. . . . . . Points is yap -2147483648
+. . Files is squad
+. . . . sonion
+. . . . . . DownloadId is 801
+. . . . . . FriendlyFileName is patterns.txt
+. . . . . . MediaType is text/plain
+. . . . . . SizeBytes is 30
+. . . . . . FixtureText is yap Synthetic sequence worksheet.\n
