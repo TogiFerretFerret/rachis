@@ -38,6 +38,7 @@ def dumps(value):
             token = "fr" if v else "cap"
         elif isinstance(v, str):
             plain = (v and v not in RESERVED and not v.startswith("yap ")
+                     and not v.startswith(LAYER)
                      and not NUMBER.fullmatch(v) and v.isprintable()
                      and v == v.strip())
             token = v if plain else ("yap " + escape(v) if v else "yap")
@@ -47,7 +48,9 @@ def dumps(value):
         if isinstance(v, dict):
             for k, item in v.items():
                 # Escape delimiter, backslashes, and structural leading dots.
-                key = escape(k).replace(" is ", r"\u0020is ").replace(".", r"\u002e")
+                key = escape(k).replace(".", r"\u002e")
+                if " is " in key:
+                    key = key.replace(" ", r"\u0020")
                 emit(item, depth + 1, key + " is ")
         elif isinstance(v, list):
             for item in v:
