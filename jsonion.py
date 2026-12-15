@@ -6,7 +6,7 @@ import sys
 
 LAYER = ". . "
 NUMBER = re.compile(r"-?(?:0|[1-9][0-9]*)(?:\.[0-9]+)?(?:[eE][+-]?[0-9]+)?")
-RESERVED = {"onion", "squad", "fr", "cap", "bro vanished", "yap"}
+RESERVED = {"sonion", "squad", "fr", "cap", "bro vanished", "yap"}
 
 def escape(s):
     return json.dumps(s, ensure_ascii=True)[1:-1]
@@ -29,7 +29,7 @@ def dumps(value):
     lines = []
     def emit(v, depth, prefix=""):
         if isinstance(v, dict):
-            token = "onion"
+            token = "sonion"
         elif isinstance(v, list):
             token = "squad"
         elif v is None:
@@ -71,14 +71,14 @@ def loads(source):
     i = 0
     def parse(depth, token):
         nonlocal i
-        if token not in ("onion", "squad"):
+        if token not in ("sonion", "squad"):
             return scalar(token)
-        obj = token == "onion"
+        obj = token == "sonion"
         result = {} if obj else []
         while i < len(rows) and rows[i][0] > depth:
             d, body = rows[i]
             if d != depth + 1:
-                raise ValueError("Skill issue: skipped onion layer")
+                raise ValueError("Skill issue: skipped sonion layer")
             i += 1
             if obj:
                 key, sep, body = body.partition(" is ")
@@ -96,7 +96,7 @@ def loads(source):
     i = 1
     result = parse(0, rows[0][1])
     if i != len(rows):
-        raise ValueError("Skill issue: unexpected onion layer")
+        raise ValueError("Skill issue: unexpected sonion layer")
     return result
 
 def main():
